@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Journal de Fred</title>
+    <link>https://frdmcd.github.io/jdf-wpcl8kem/</link>
+    <language>fr</language>
+    <description>Le journal audio du matin.</description>
+    <lastBuildDate>Sat, 19 Dec 2026 05:13:26 +0000</lastBuildDate>
+    <itunes:author>Journal de Fred</itunes:author>
+    <itunes:summary>Le journal audio du matin.</itunes:summary>
+    <itunes:image href="https://frdmcd.github.io/jdf-wpcl8kem/cover.jpg"/>
+    <image><url>https://frdmcd.github.io/jdf-wpcl8kem/cover.jpg</url><title>Journal de Fred</title><link>https://frdmcd.github.io/jdf-wpcl8kem/</link></image>
+    <itunes:category text="News"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Journal du samedi 19 décembre 2026</title>
+      <description>Salut Fred, on est samedi dix-neuf décembre. Les titres d'abord. Premier titre : la France se prépare à une grosse journée de manifestations, avec plus de mille actions annoncées et soixante-dix mille policiers et gendarmes mobilisés. Deuxième titre : le budget deux mille vingt-sept est définitivement adopté. Troisième titre : au Canada, le renseignement pointe l'Iran derrière des tirs contre des synagogues à Toronto. Et quatrième titre : le chanteur William Sheller est mort. On y va.</description>
+      <enclosure url="https://frdmcd.github.io/jdf-wpcl8kem/2026-12-19.mp3" length="12378680" type="audio/mpeg"/>
+      <guid isPermaLink="false">journal-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 05:13:23 +0000</pubDate>
+      <itunes:duration>00:17:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Journal du vendredi 18 décembre 2026</title>
+      <description>Salut Fred, on est vendredi dix-huit décembre. Le Congrès américain a annulé le veto de Donald Trump sur la loi Epstein. Wall Street a fait un énorme rebond jeudi, et le CAC quarante a enfin coupé sa série de baisses. L'Europe a infligé une amende record à TikTok. Et en France, tout le monde regarde samedi, avec soixante-dix mille policiers et gendarmes mobilisés pour les manifestations.</description>
+      <enclosure url="https://frdmcd.github.io/jdf-wpcl8kem/2026-12-18.mp3" length="12968316" type="audio/mpeg"/>
+      <guid isPermaLink="false">journal-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 05:44:17 +0000</pubDate>
+      <itunes:duration>00:18:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Journal du jeudi 17 décembre 2026</title>
+      <description>Salut Fred, on est jeudi dix-sept décembre. Au menu ce matin : Macron, Zelensky et la course aux intercepteurs. Un accord de libre-échange entre l'Europe et l'Inde. Et le budget français, avec les deux derniers quarante-neuf-trois et les motions de censure. Côté marchés, tout le monde regarde la BCE, qui se réunit aujourd'hui. On commence par l'Ukraine, et par un sujet qui va t'intéresser : les intercepteurs de missiles.</description>
+      <enclosure url="https://frdmcd.github.io/jdf-wpcl8kem/2026-12-17.mp3" length="13137590" type="audio/mpeg"/>
+      <guid isPermaLink="false">journal-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 05:44:17 +0000</pubDate>
+      <itunes:duration>00:18:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Journal du mercredi 16 décembre 2026</title>
+      <description>Salut Fred, on est mercredi seize décembre. Au programme ce matin. Le G vingt de Miami s'est terminé sans un mot sur l'Ukraine dans la déclaration finale, et Macron trouve que cette mention était nécessaire. Trump dit à Poutine et à Zelensky qu'une rencontre pourrait prendre dix minutes. Zelensky est à Paris aujourd'hui pour parler défense antiaérienne. Les États-Unis et l'Inde ont signé un accord commercial d'environ cinq cents milliards de dollars. Un séisme a fait au moins soixante-deux morts dans le Gansu, en Chine. Et côté marchés, le CAC quarante serait en repli pour la quatrième séance …</description>
+      <enclosure url="https://frdmcd.github.io/jdf-wpcl8kem/2026-12-16.mp3" length="13285547" type="audio/mpeg"/>
+      <guid isPermaLink="false">journal-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 05:45:27 +0000</pubDate>
+      <itunes:duration>00:18:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Journal du mardi 15 décembre 2026</title>
+      <description>Salut Fred, on est mardi quinze décembre. Au programme ce matin. Le G20 de Miami, avec un Poutine qui aurait pris la parole malgré son absence annoncée. Friedrich Merz, qui s'adresse directement à Lavrov. Marine Tondelier qui se retire au profit de Mélenchon. Wall Street qui lâche plus d'un pour cent, avec Stellantis en pleine chute. Et la Belgique sans gouvernement, avec le nucléaire en suspens.</description>
+      <enclosure url="https://frdmcd.github.io/jdf-wpcl8kem/2026-12-15.mp3" length="11775565" type="audio/mpeg"/>
+      <guid isPermaLink="false">journal-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 05:41:56 +0000</pubDate>
+      <itunes:duration>00:16:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Journal du lundi 14 décembre 2026</title>
+      <description>Salut Fred, on est lundi quatorze décembre. Au programme ce matin : le G20 s'ouvre à Miami sans Poutine, Zelensky accuse l'administration Trump de ne pas vouloir qu'il gagne, le budget français joue sa survie à l'Assemblée, et les banques centrales vont occuper toute la semaine. On commence par le G20.</description>
+      <enclosure url="https://frdmcd.github.io/jdf-wpcl8kem/2026-12-14.mp3" length="9845221" type="audio/mpeg"/>
+      <guid isPermaLink="false">journal-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 05:47:13 +0000</pubDate>
+      <itunes:duration>00:13:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Journal du dimanche 13 décembre 2026</title>
+      <description>Salut Fred, on est dimanche treize décembre. Voilà les titres. En Serbie, une usine d'explosifs a sauté près de Belgrade : au moins onze morts et plus de mille sept cents blessés. En Belgique, le roi a accepté la démission du Premier ministre Bart De Wever, et le pays entre en crise. Côté Ukraine, Trump aurait dit à Zelensky de ne plus compter sur de nouveaux Patriot, et de filer à Moscou négocier. En Allemagne, l'extrême droite dirige un Land pour la première fois depuis le nazisme, et des dizaines de milliers de personnes ont manifesté hier. Et en France, David Lisnard tient cet après-midi à…</description>
+      <enclosure url="https://frdmcd.github.io/jdf-wpcl8kem/2026-12-13.mp3" length="13492750" type="audio/mpeg"/>
+      <guid isPermaLink="false">journal-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 05:11:22 +0000</pubDate>
+      <itunes:duration>00:18:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Journal du samedi 12 décembre 2026</title>
+      <description>Salut Fred, on est samedi douze décembre. Voilà les titres. Donald Trump annonce que Vladimir Poutine accepterait deux trêves pendant les fêtes, et un gros échange de prisonniers. À Kyiv, une voiture piégée a fait quatre morts en plein centre-ville. En Israël, Gadi Eisenkot prend la tête du gouvernement, et Benyamin Netanyahou passe dans l'opposition. À Milwaukee, un jeune de dix-neuf ans a attaqué un centre islamique en direct sur les réseaux. Et en France, le conseil d'EDF a donné son feu vert à la construction des premiers EPR deux.</description>
+      <enclosure url="https://frdmcd.github.io/jdf-wpcl8kem/2026-12-12.mp3" length="11998442" type="audio/mpeg"/>
+      <guid isPermaLink="false">journal-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 05:14:55 +0000</pubDate>
+      <itunes:duration>00:16:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Journal du vendredi 11 décembre 2026</title>
+      <description>Salut Fred, on est vendredi onze décembre. Au programme ce matin. Gadi Eisenkot est investi Premier ministre en Israël, et c'est la fin de l'ère Netanyahou. En Allemagne, un responsable d'extrême droite dirige désormais un Land, la Saxe-Anhalt. Vladimir Poutine juge la prise de Donetsk inévitable et renforce Kaliningrad. Wall Street a plongé de près de trois pour cent jeudi. Et EDF donne son feu vert pour les six premiers EPR deux.</description>
+      <enclosure url="https://frdmcd.github.io/jdf-wpcl8kem/2026-12-11.mp3" length="11631056" type="audio/mpeg"/>
+      <guid isPermaLink="false">journal-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 05:47:54 +0000</pubDate>
+      <itunes:duration>00:16:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Journal du jeudi 10 décembre 2026</title>
+      <description>Salut Fred, on est jeudi dix décembre. Les titres. L'affaire Deranque s'envenime : la pression monte sur le député insoumis Raphaël Arnault, et la présidente de l'Assemblée lui demande de démissionner. La Fed a relevé ses taux de vingt-cinq points de base, et elle annonce encore des hausses pour l'an prochain. Le Conseil de politique nucléaire a lancé huit nouveaux réacteurs EPR deux. À Riyad, nouvelle attaque houthie contre une tour du quartier d'Olaya, treize blessés. À Taïwan, l'amiral américain Paparo juge Pékin de plus en plus confiant. Et la France étudie un missile balistique convention…</description>
+      <enclosure url="https://frdmcd.github.io/jdf-wpcl8kem/2026-12-10.mp3" length="14397110" type="audio/mpeg"/>
+      <guid isPermaLink="false">journal-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 05:46:42 +0000</pubDate>
+      <itunes:duration>00:19:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Journal du mardi 8 décembre 2026</title>
+      <description>Salut Fred, on est mardi huit décembre. Voici les titres. Vincent Bolloré a été giflé devant la salle d'audience, à l'ouverture de son procès pour corruption. En Israël, Gadi Eisenkot dit avoir les soutiens pour former un gouvernement minoritaire et remplacer Netanyahou. Côté présidentielle, un sondage Harris met Marine Le Pen en tête, avec David Lisnard à égalité avec elle au second tour. Le gouvernement Lecornu sort un plan de deux milliards d'euros pour les étudiants. Et sur les marchés, Tesla et SpaceX renoncent à leur fusion, et Wall Street a perdu un pour cent hier, sur le S-P-cinq-cents…</description>
+      <enclosure url="https://frdmcd.github.io/jdf-wpcl8kem/2026-12-08.mp3" length="14767630" type="audio/mpeg"/>
+      <guid isPermaLink="false">journal-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 05:33:49 +0000</pubDate>
+      <itunes:duration>00:20:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Journal du lundi 7 décembre 2026</title>
+      <description>Salut Fred, on est lundi sept décembre. Gros week-end, on a de quoi raconter. D'abord les titres. Israël dit avoir tué Nafez Sabih, le chef de la branche armée du Hamas, et le Hamas a confirmé. Les Américains ont immobilisé un nouveau pétrolier dans le golfe d'Oman. La Russie a encore frappé l'Ukraine, Kiev compris. La France va diviser par deux les visas touristiques accordés aux Russes en deux mille vingt-sept. Et côté marchés, le bitcoin a plongé sous quarante et un mille dollars avant de rebondir, pendant que Wall Street a lâché vendredi, juste avant une semaine de banques centrales, avec …</description>
+      <enclosure url="https://frdmcd.github.io/jdf-wpcl8kem/2026-12-07.mp3" length="16119624" type="audio/mpeg"/>
+      <guid isPermaLink="false">journal-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 05:42:57 +0000</pubDate>
+      <itunes:duration>00:22:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Journal du dimanche 6 décembre 2026</title>
+      <description>Salut Fred, on est dimanche six décembre. Un dimanche calme sur les marchés, mais pas du tout sur le front diplomatique. Au programme ce matin. Le Kremlin maintient que le faux appel entre Macron et Burnham est authentique, et il en profite pour contester la place des Européens à la table des négociations. Le patron de la CIA sur un Poutine mal informé, selon Little Think Tank. Un réseau de sabotage russe démantelé. En France, Bruno Retailleau et la bataille autour des dates de la présidentielle. Puis la Bourse, avec une semaine qui finit en secousse, la Fed mercredi, et deux nouvelles côté nu…</description>
+      <enclosure url="https://frdmcd.github.io/jdf-wpcl8kem/2026-12-06.mp3" length="12956091" type="audio/mpeg"/>
+      <guid isPermaLink="false">journal-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 05:11:18 +0000</pubDate>
+      <itunes:duration>00:17:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Journal du samedi 5 décembre 2026</title>
+      <description>Salut Fred, on est samedi cinq décembre. D'abord, les titres. Un F-16 américain est tombé près du détroit d'Ormuz. Le pilote est vivant, récupéré par un bateau-drone. Cause encore inconnue.</description>
+      <enclosure url="https://frdmcd.github.io/jdf-wpcl8kem/2026-12-05.mp3" length="14730954" type="audio/mpeg"/>
+      <guid isPermaLink="false">journal-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 05:09:40 +0000</pubDate>
+      <itunes:duration>00:20:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>

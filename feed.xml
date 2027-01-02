@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Journal de Fred</title>
+    <link>https://frdmcd.github.io/jdf-wpcl8kem/</link>
+    <language>fr</language>
+    <description>Le journal audio du matin.</description>
+    <lastBuildDate>Sat, 02 Jan 2027 05:15:28 +0000</lastBuildDate>
+    <itunes:author>Journal de Fred</itunes:author>
+    <itunes:summary>Le journal audio du matin.</itunes:summary>
+    <itunes:image href="https://frdmcd.github.io/jdf-wpcl8kem/cover.jpg"/>
+    <image><url>https://frdmcd.github.io/jdf-wpcl8kem/cover.jpg</url><title>Journal de Fred</title><link>https://frdmcd.github.io/jdf-wpcl8kem/</link></image>
+    <itunes:category text="News"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Journal du samedi 2 janvier 2027</title>
+      <description>Salut Fred, on est samedi deux janvier. Et la nuit a été longue. Première info : les États-Unis et Israël ont repris les frappes contre l'Iran. Deuxième info : le guide suprême, Mojtaba Khamenei, était visé à Machhad, et son sort est inconnu à cette heure. Troisième info : en Ukraine, nuit de frappes le jour de l'An, avec des accusations dans les deux sens. Et à Paris, le Quai d'Orsay mobilise ses services pour les Français de la région.</description>
+      <enclosure url="https://frdmcd.github.io/jdf-wpcl8kem/2027-01-02.mp3" length="11647983" type="audio/mpeg"/>
+      <guid isPermaLink="false">journal-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 05:15:26 +0000</pubDate>
+      <itunes:duration>00:16:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Journal du vendredi 1 janvier 2027</title>
+      <description>Salut Fred, bonne année ! On est vendredi premier janvier. Les titres du jour, en une minute. En Iran, des explosions ont été signalées cette nuit dans le sud du pays. L'origine reste inconnue, et Washington comme les autorités locales démentent. À Cuba, la justification de la frappe américaine est de plus en plus contestée, jusque dans les services de renseignement américains. En Ukraine, la trêve du Nouvel An est déjà émaillée d'accusations de violations. Et côté Bourse, Wall Street a fini l'année dans le rouge, avec un pétrole en forte hausse.</description>
+      <enclosure url="https://frdmcd.github.io/jdf-wpcl8kem/2027-01-01.mp3" length="10123581" type="audio/mpeg"/>
+      <guid isPermaLink="false">journal-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 05:49:54 +0000</pubDate>
+      <itunes:duration>00:14:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Journal du jeudi 31 décembre 2026</title>
+      <description>Salut Fred, on est jeudi trente et un décembre. C'est le dernier journal de l'année, alors on y va tranquillement, mais il y a de la matière. Les titres. À Cuba, la frappe américaine de lundi continue de faire débat, surtout sur le plan juridique. Côté Iran, Israël serait en alerte, et le bilan américain de la guerre reste très discuté. En Ukraine, une grosse attaque russe sur l'énergie a laissé des traces jusqu'en Moldavie, et de nouvelles négociations seraient prévues en janvier. En France, Sébastien Lecornu parle d'une vague de cyberattaques sans précédent. Et en Bourse, Wall Street a recul…</description>
+      <enclosure url="https://frdmcd.github.io/jdf-wpcl8kem/2026-12-31.mp3" length="12549208" type="audio/mpeg"/>
+      <guid isPermaLink="false">journal-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 05:48:34 +0000</pubDate>
+      <itunes:duration>00:17:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Journal du mercredi 30 décembre 2026</title>
+      <description>Salut Fred, on est mercredi trente décembre. Quatre titres pour commencer. Cuba : la justification de la frappe américaine est de plus en plus contestée, et l'ONU s'est réunie hier. Ukraine : nouvelle nuit de missiles sur Kyiv, à la veille d'une trêve du Nouvel An. Wall Street recule pour la deuxième séance de suite, avec un taux américain à dix ans qui passe cinq pour cent. Et en France, le BHV, qui vient de fermer, serait renvoyé en procès pour travail dissimulé.</description>
+      <enclosure url="https://frdmcd.github.io/jdf-wpcl8kem/2026-12-30.mp3" length="13121289" type="audio/mpeg"/>
+      <guid isPermaLink="false">journal-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 05:45:19 +0000</pubDate>
+      <itunes:duration>00:18:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Journal du mardi 29 décembre 2026</title>
+      <description>Salut Fred, on est mardi vingt-neuf décembre. Les titres du jour. À Cuba, les États-Unis ont frappé le port de La Havane dans la nuit de dimanche à lundi, et La Havane a répondu en rompant ses relations diplomatiques avec Washington. En Ukraine, Zelensky prévient que la Russie prépare une attaque massive avant le Nouvel An, pendant que quatre civils ont été tués lundi près de Kharkiv. En RDC, l'épidémie d'Ebola dépasse les quatorze mille cas confirmés. Et côté marchés, le CAC quarante grimpe pour la septième séance de suite, alors que Wall Street recule, avec Cuba en toile de fond.</description>
+      <enclosure url="https://frdmcd.github.io/jdf-wpcl8kem/2026-12-29.mp3" length="11650804" type="audio/mpeg"/>
+      <guid isPermaLink="false">journal-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 05:49:29 +0000</pubDate>
+      <itunes:duration>00:16:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Journal du lundi 28 décembre 2026</title>
+      <description>Salut Fred, on est lundi vingt-huit décembre. Voici les titres. Des explosions ont secoué la banlieue sud de Beyrouth cette nuit, sans qu'on sache encore pourquoi. Donald Trump ne signera pas la loi qui durcit les exportations de puces vers la Chine, mais il la laisse devenir loi. En Serbie, la Liste étudiante revendique la victoire à la présidentielle. Et à Cuba, Washington précise ses exigences.</description>
+      <enclosure url="https://frdmcd.github.io/jdf-wpcl8kem/2026-12-28.mp3" length="10464323" type="audio/mpeg"/>
+      <guid isPermaLink="false">journal-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 05:43:49 +0000</pubDate>
+      <itunes:duration>00:14:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Journal du dimanche 27 décembre 2026</title>
+      <description>Salut Fred, on est dimanche vingt-sept décembre. Les Bourses sont fermées, alors ce matin, c'est surtout l'actualité internationale, et elle est chargée. Les titres. Israël a frappé Beyrouth samedi soir, en visant le chef d'état-major du Hezbollah, et le mouvement a confirmé sa mort. À Cuba, les États-Unis rapprochent avions et navires, et le président Díaz-Canel répond qu'il n'y aura ni reddition ni surprise. À Kiev, les frappes russes ont repris environ une heure après la fin de la trêve de Noël. Un drone russe est tombé en Pologne, près de Hrubieszów. Et la Serbie vote aujourd'hui pour élir…</description>
+      <enclosure url="https://frdmcd.github.io/jdf-wpcl8kem/2026-12-27.mp3" length="12085900" type="audio/mpeg"/>
+      <guid isPermaLink="false">journal-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 05:13:28 +0000</pubDate>
+      <itunes:duration>00:16:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Journal du samedi 26 décembre 2026</title>
+      <description>Salut Fred, on est samedi vingt-six décembre. Lendemain de Noël, une matinée calme, mais il y a quand même de quoi raconter. Les titres. En Finlande, l'engin abattu mercredi serait très probablement un missile de croisière russe, selon franceinfo. À Kinshasa, les inondations ont fait au moins cent quinze morts. Le roi Charles III, dans son discours de Noël, met en garde contre les dangers de l'intelligence artificielle. Et à Wall Street, la séance de jeudi, écourtée, s'est terminée avec le Dow Jones au-dessus de cinquante mille points.</description>
+      <enclosure url="https://frdmcd.github.io/jdf-wpcl8kem/2026-12-26.mp3" length="8263454" type="audio/mpeg"/>
+      <guid isPermaLink="false">journal-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 05:11:55 +0000</pubDate>
+      <itunes:duration>00:11:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Journal du vendredi 25 décembre 2026</title>
+      <description>Salut Fred, on est vendredi vingt-cinq décembre. Joyeux Noël ! Au programme ce matin : un pétrolier touché près d'Oman, selon franceinfo. Macron qui hausse le ton face à l'Iran. Moscou qui met en garde Washington sur Cuba. Une trêve ukrainienne qui tient plus ou moins. Et le BHV, qui va fermer ses portes dimanche soir.</description>
+      <enclosure url="https://frdmcd.github.io/jdf-wpcl8kem/2026-12-25.mp3" length="11008192" type="audio/mpeg"/>
+      <guid isPermaLink="false">journal-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 05:45:59 +0000</pubDate>
+      <itunes:duration>00:15:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Journal du jeudi 24 décembre 2026</title>
+      <description>Salut Fred, on est jeudi vingt-quatre décembre, c'est la veille de Noël. Au programme ce matin. La trêve de Noël a commencé en Ukraine, pour quarante-huit heures. L'élection présidentielle est avancée d'une semaine : premier tour le onze avril, second tour le vingt-cinq avril. La Finlande a abattu un objet venu de l'est, près de la frontière. Et à Wall Street, le Dow Jones repasse au-dessus de cinquante mille points, avec des marchés qui ferment tôt aujourd'hui et pas du tout demain.</description>
+      <enclosure url="https://frdmcd.github.io/jdf-wpcl8kem/2026-12-24.mp3" length="11352695" type="audio/mpeg"/>
+      <guid isPermaLink="false">journal-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 05:46:37 +0000</pubDate>
+      <itunes:duration>00:15:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Journal du mercredi 23 décembre 2026</title>
+      <description>Salut Fred, on est mercredi vingt-trois décembre. Les titres. Les Européens reçoivent un ultimatum de Jared Kushner, l'émissaire de Donald Trump : pas de garantie américaine pour l'Ukraine après la guerre sans accord préalable sur la sécurité du continent. À Washington, le Congrès ne votera pas la loi de défense cette année, une première depuis soixante-cinq ans. En Bourse, les puces d'intelligence artificielle plombent Wall Street, avec Nvidia dans le viseur. Et Hollywood est en deuil : Clint Eastwood est mort à quatre-vingt-seize ans.</description>
+      <enclosure url="https://frdmcd.github.io/jdf-wpcl8kem/2026-12-23.mp3" length="11494383" type="audio/mpeg"/>
+      <guid isPermaLink="false">journal-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 05:46:22 +0000</pubDate>
+      <itunes:duration>00:15:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Journal du mardi 22 décembre 2026</title>
+      <description>Salut Fred, on est mardi vingt-deux décembre. Au programme ce matin : Macron à Beyrouth, alors que la mission de l'ONU au Liban touche à sa fin. Des arrestations dans l'affaire du port de Beyrouth. Le Congrès américain qui vote sa loi sur les puces. Jean-Noël Barrot qui entre dans Gaza. Et Wall Street qui grimpe pour la quatrième séance de suite. On commence par le Liban. Emmanuel Macron est reçu ce mardi à Beyrouth par le président Joseph Aoun. Hier, il était dans le sud, à la base de Deir Kifa, pour fêter Noël avec les Casques bleus français. Il en a profité pour rendre hommage aux deux sold…</description>
+      <enclosure url="https://frdmcd.github.io/jdf-wpcl8kem/2026-12-22.mp3" length="13563594" type="audio/mpeg"/>
+      <guid isPermaLink="false">journal-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 05:45:08 +0000</pubDate>
+      <itunes:duration>00:18:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Journal du lundi 21 décembre 2026</title>
+      <description>Salut Fred, on est lundi vingt et un décembre. Les titres. Emmanuel Macron est au Liban aujourd'hui, au lendemain d'un grand rassemblement du Hezbollah à Beyrouth contre son désarmement. En France, un projet d'attentat d'ultradroite visant le siège de La France insoumise a été déjoué, et deux jeunes de dix-sept et dix-huit ans sont mis en examen. En Irak, un drone a touché un pétrolier au port de Bassora, et le pompage de brut a été suspendu. Sur le pont de Crimée, les dégâts font l'objet de versions contradictoires. Et côté marchés, la Banque du Japon a relevé ses taux au plus haut depuis mil…</description>
+      <enclosure url="https://frdmcd.github.io/jdf-wpcl8kem/2026-12-21.mp3" length="11001609" type="audio/mpeg"/>
+      <guid isPermaLink="false">journal-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 05:46:51 +0000</pubDate>
+      <itunes:duration>00:15:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Journal du dimanche 20 décembre 2026</title>
+      <description>Salut Fred, on est dimanche vingt décembre. Au programme ce matin : En mer Noire, trois navires marchands ont été frappés par des drones près de Sulina, côté roumain. Bucarest accuse Moscou.</description>
+      <enclosure url="https://frdmcd.github.io/jdf-wpcl8kem/2026-12-20.mp3" length="11289374" type="audio/mpeg"/>
+      <guid isPermaLink="false">journal-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 05:12:33 +0000</pubDate>
+      <itunes:duration>00:15:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
